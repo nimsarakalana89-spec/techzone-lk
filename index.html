@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TechZone LK — explore phones, tablets, laptops, CPUs and GPUs.">
+  <meta name="theme-color" content="#070b14">
+  <title>TechZone LK — Explore Technology</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span>TECH</span>ZONE <b>LK</b></a>
+  <nav><a href="#explore">Explore</a><a href="#compare">Compare</a><a href="#about">About</a></nav>
+  <a class="nav-cta" href="#explore">Find a device <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><i></i> SRI LANKA'S TECH DISCOVERY HUB</div>
+      <h1>Know your tech.<br><span>Choose smarter.</span></h1>
+      <p>Explore device specifications, compare phones and laptops, and learn the tech behind the screen.</p>
+      <div class="hero-actions"><a class="btn primary" href="#explore">Explore devices <span>→</span></a><a class="btn ghost" href="#about">What is TechZone?</a></div>
+      <div class="hero-meta"><span>📱 Phones</span><span>💻 Laptops</span><span>▣ Tablets</span><span>⚡ CPUs & GPUs</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Technology illustration">
+      <div class="visual-glow"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="device-stack"><div class="device-screen"><div class="screen-top"></div><div class="screen-lines"></div><div class="screen-chip">TZ<span>LK</span></div></div><div class="device-base"></div></div>
+      <div class="float-label label-one">⚡ SPECS THAT MATTER</div><div class="float-label label-two">EXPLORE • COMPARE • LEARN</div>
+    </div>
+  </section>
+
+  <section class="section" id="explore">
+    <div class="section-heading"><div><div class="eyebrow">DEVICE DATABASE</div><h2>Find your device</h2><p>Search the sample catalog by model, brand or chip.</p></div><div class="result-count" id="resultCount">0 devices</div></div>
+    <div class="search-row"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Search e.g. Galaxy A55, Ryzen, MediaPad..." autocomplete="off"></label><button class="btn primary" id="clearSearch">Clear</button></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="All">All devices</button><button class="filter" data-filter="Phone">Phones</button><button class="filter" data-filter="Laptop">Laptops</button><button class="filter" data-filter="Tablet">Tablets</button><button class="filter" data-filter="CPU">CPUs</button><button class="filter" data-filter="GPU">GPUs</button>
+    </div>
+    <div class="device-grid" id="deviceGrid" aria-live="polite"></div>
+    <p class="data-note"><strong>Database note:</strong> This starter catalog contains example entries, not a complete live global database. Specifications can vary by region and exact model number. Check the manufacturer's page before buying.</p>
+  </section>
+
+  <section class="section compare-section" id="compare">
+    <div class="section-heading"><div><div class="eyebrow">SIDE-BY-SIDE</div><h2>Compare devices</h2><p>Choose two catalog entries to compare their available information.</p></div></div>
+    <div class="compare-controls"><label>Device one<select id="deviceOne"></select></label><label>Device two<select id="deviceTwo"></select></label></div>
+    <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>Specification</th><th id="compareNameOne">Device one</th><th id="compareNameTwo">Device two</th></tr></thead><tbody id="compareBody"></tbody></table></div>
+  </section>
+
+  <section class="section feature-section" id="about">
+    <div class="section-heading"><div><div class="eyebrow">BUILT FOR TECH FANS</div><h2>Technology, made simple.</h2><p>Our goal is to make device information easier to understand.</p></div></div>
+    <div class="feature-grid">
+      <article class="feature-card"><span>📱</span><h3>Device discovery</h3><p>Look up phones, tablets and laptops in one place.</p></article>
+      <article class="feature-card"><span>⚖️</span><h3>Easy comparisons</h3><p>Compare available specifications side by side.</p></article>
+      <article class="feature-card"><span>🧠</span><h3>Tech learning</h3><p>Understand processors, graphics, memory and displays.</p></article>
+      <article class="feature-card"><span>🇱🇰</span><h3>Made for Sri Lanka</h3><p>A growing technology resource for local tech lovers.</p></article>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="#"><span>TECH</span>ZONE <b>LK</b></a><p>Explore technology. Make it simple.</p><small>© <span id="year"></span> TechZone LK. Specifications are for information only.</small></footer>
+
+<dialog id="deviceDialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div class="eyebrow">DEVICE DETAILS</div><div id="dialogContent"></div></dialog>
+<script src="devices.js"></script><script src="app.js"></script>
+</body>
+</html>
